@@ -1,0 +1,21 @@
+.tituloa{
+    margin-top: 15%;  
+ 
+}
+
+.login{
+    margin-top: 4%;
+    width: 15%;
+}
+
+.name{
+    margin-top: 3%;
+}
+
+.pass{
+    margin-top: 3%;
+}
+
+body{
+    background-color: #F4F0E4;
+}

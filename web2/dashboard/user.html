@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+    <meta name="generator" content="Hugo 0.84.0">
+    <title>Dashboard Template · Bootstrap v5.0</title>
+
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.0/examples/dashboard/">
+
+    
+
+    <!-- Bootstrap core CSS -->
+<link href="pligin/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <style>
+      .bd-placeholder-img {
+        font-size: 1.125rem;
+        text-anchor: middle;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        user-select: none;
+      }
+
+      @media (min-width: 768px) {
+        .bd-placeholder-img-lg {
+          font-size: 3.5rem;
+        }
+      }
+    </style>
+
+    
+    <!-- Custom styles for this template -->
+    <link href="dashboard.css" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container vh-100 d-flex justify-content-center align-items-center">
+        <form class="w-50">
+            <fieldset>
+            <legend>usuario</legend>
+             
+            <label class="form-label">nombre</label>
+            <div class="input-group mb-3">
+                <span class="input-group-text" id="basic-addon1">@</span>
+                <input type="text" class="form-control name" placeholder="" value="" aria-label="Username" aria-describedby="basic-addon1">
+            </div>
+            <div class="mb-3">
+                <label for="staticTextInput" class="form-label">Disabled input</label>
+                <input type="text" id="staticTextInput" 
+                    class="form-control" 
+                    value="Texto estático" readonly>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">permiso</label>
+                <select class="form-select selecti">
+                <option selected>baimena</option>
+                    <option value="1" data-auto = "true" >true</option>
+                    <option value="2" data-auto = "false">false</option>
+                </select>
+            </div>
+
+            <button type="button" class="btn btn-primary userlog">registrar</button>
+            <button type="button" class="btn btn-primary exit">atras</button>
+            </fieldset>
+        </form>
+</div>
+    
+      <script src="pligin/jquery-4.0.0.min.js"></script>
+      <script src="pligin/bootstrap.bundle.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/feather-icons@4.28.0/dist/feather.min.js" integrity="sha384-uO3SXW5IuS1ZpFPKugNNWqTZRRglnUJK6UAZ/gxOX80nxEkN9NcGZTftn6RzhGWE" crossorigin="anonymous"></script><script src="https://cdn.jsdelivr.net/npm/chart.js@2.9.4/dist/Chart.min.js" integrity="sha384-zNy6FEbO50N+Cg5wap8IKA4M/ZnLJgzc6w2NqACZaK0u0FXfOWRRJOnQtpZun8ha" crossorigin="anonymous"></script><script src="dashboard.js"></script>
+      <script src="javascript/user.js"></script>
+  </body>
+</html>
